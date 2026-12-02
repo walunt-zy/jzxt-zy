@@ -1,0 +1,27 @@
+# 依赖目录
+node_modules/
+
+# 构建产物
+dist/
+
+# 本地环境配置
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.suo
+
+# 临时文件
+.tmp/
+*.tmp
