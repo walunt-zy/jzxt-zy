@@ -52,6 +52,9 @@ npm run build:single
 **方式二：开发服务器（改代码时用）**  
 执行 `npm run dev`，浏览器访问 `http://localhost:5173/`。
 
+**方法三： 用GitHub线上地址**
+执行"https://github.com/walunt-zy/jzxt-zy"
+
 ## 部署说明
 
 `npm run build` 后生成 `dist` 目录，将其中的静态文件部署到任意静态托管平台（如 GitHub Pages、Vercel、Netlify、阿里云 OSS 等）即可。
