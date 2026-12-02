@@ -53,7 +53,7 @@ npm run build:single
 执行 `npm run dev`，浏览器访问 `http://localhost:5173/`。
 
 **方法三： 用GitHub线上地址**
-执行"https://github.com/walunt-zy/jzxt-zy](https://walunt-zy.github.io/jzxt-zy/"
+执行"https://walunt-zy.github.io/jzxt-zy/#/dashboard"
 
 ## 部署说明
 
