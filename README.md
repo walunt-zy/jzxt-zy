@@ -42,7 +42,7 @@ npm run preview
 npm run build:single
 ```
 
-## 两种打开方式
+## 三种打开方式
 
 **方式一：双击 HTML（最简单，无需任何命令）**  
 桌面上的「个人记账理财系统-双击打开版.html」或 `dist/index.html` 可直接双击用浏览器打开。它是单文件版，所有 JS/CSS 都已内联，不依赖服务器。适合答辩演示、拷贝给别人。
@@ -53,7 +53,7 @@ npm run build:single
 执行 `npm run dev`，浏览器访问 `http://localhost:5173/`。
 
 **方法三： 用GitHub线上地址**
-执行"https://github.com/walunt-zy/jzxt-zy"
+执行"https://github.com/walunt-zy/jzxt-zy](https://walunt-zy.github.io/jzxt-zy/"
 
 ## 部署说明
 
