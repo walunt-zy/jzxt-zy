@@ -42,17 +42,13 @@ npm run preview
 npm run build:single
 ```
 
-## 三种打开方式
-
-**方式一：双击 HTML（最简单，无需任何命令）**  
-桌面上的「个人记账理财系统-双击打开版.html」或 `dist/index.html` 可直接双击用浏览器打开。它是单文件版，所有 JS/CSS 都已内联，不依赖服务器。适合答辩演示、拷贝给别人。
-
+## 两种打开方式
 > 注意：项目根目录的 `index.html` 是开发入口，**不能双击打开**（会因浏览器安全策略白屏），必须通过 `npm run dev` 启动服务器访问。
 
-**方式二：开发服务器（改代码时用）**  
+**方式一：开发服务器（改代码时用）**  
 执行 `npm run dev`，浏览器访问 `http://localhost:5173/`。
 
-**方法三： 用GitHub线上地址**
+**方法二： 用GitHub线上地址**
 执行"https://walunt-zy.github.io/jzxt-zy/#/dashboard"
 
 ## 部署说明
