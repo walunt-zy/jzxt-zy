@@ -46,6 +46,7 @@ npm run build:single
 > 注意：项目根目录的 `index.html` 是开发入口，**不能双击打开**（会因浏览器安全策略白屏），必须通过 `npm run dev` 启动服务器访问。
 
 **方式一：开发服务器（改代码时用）**  
+ 需更改下执行策略 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 执行 `npm run dev`，浏览器访问 `http://localhost:5173/`。
 
 **方法二： 用GitHub线上地址**
